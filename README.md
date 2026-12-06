@@ -23,5 +23,5 @@ Due to GitHub's 100 MB file size limit, the original dataset archive is not incl
 - `model_outputs/` — Model predictions and logistic regression model checkpoints used in the career-stage analysis
 - `notebooks/` — Project code files
 - `presentation/` — Presentation slides pdf
-- `results` — Overall model results, improvement experiment results, per-class results, and career-stage analysis results
+- `results/` — Overall model results, improvement experiment results, per-class results, and career-stage analysis results
 
